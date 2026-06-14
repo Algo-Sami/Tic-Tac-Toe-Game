@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgba(255, 255, 255, 0.888);
+}
+
+body {
+    background-color: #B2B0E8;
+    overflow: hidden;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+h1 {
+    font-size: 10vmin;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    text-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+    width: max-content;
+    margin-top: 10px;
+    padding: 5px 20px;
+    background-color: #1A2980;
+    color: white;
+}
+
+#printTurn {
+    width: max-content;
+    font-size: 4vmin;
+    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 2px 10px;
+    background-color: #FFFFFF;
+    color: #1A2980;
+    border: 2px solid #1A2980;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.92);
+}
+
+.container {
+    width: max-content;
+    border-radius: 2vmin;
+    position: relative;
+    overflow: hidden;
+    padding: 6px;
+}
+
+.container::before {
+    content: "";
+    height: 150%;
+    width: 70%;
+    background-image: LINEAR-gradient(to right,  #c81c31, #dbec51, #59b1ec););
+    animation: anime 5s linear infinite;
+    transition: all 0.2s linear;
+    position: absolute;
+    left: 20%;
+    top: -25%;
+    z-index: -1;
+}
+
+@keyframes anime {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+.game {
+    width: 60vmin;
+    height: 60vmin;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1.5vmin;
+    background: linear-gradient(120deg, #d4b9c679, #9b8caba0);
+    background-color: #f5f5f5;
+    border-radius: 2vmin;
+    padding: 2px;
+}
+
+.box {
+    border: none;
+    border-radius: 2vmin;
+    background-color: #1a2980d7;
+    font-size: 8vmin;
+    font-weight: bold;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#reset {
+    background-color: #1A2A80;
+    border: none;
+    padding: 2vmin;
+    border-radius: 50px;
+    font-size: 3vmin;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#newBtn {
+    background-color: #1A2A80;
+    border: none;
+    padding: 2vmin;
+    border-radius: 50px;
+    font-size: 3vmin;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    width: max-content;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#message {
+    font-weight: bold;
+    font-size: 10vmin;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    text-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+    width: max-content;
+    background-color: #1A2980;
+    color: white;
+    padding: 10px 20px;
+}
+
+.msg-container {
+    height: 100vh;
+    display: grid;
+    place-content: center;
+    gap: 40px;
+    justify-items: center;
+}
+
+.remove {
+    display: none;
+}
